@@ -1,0 +1,19 @@
+# Collector Hub
+
+A React web application for collectors to manage, browse and trade collections.
+
+## 🚀 Demo Video
+(https://youtu.be/9nJPU2_T1zs)
+
+## ✨ Features
+- Browse Collections
+- Marketplace for trading
+- Social Feed
+
+## 🛠️ Tech Stack
+React, Tailwind CSS, JavaScript
+
+## 📦 How to Run
+```bash
+npm install
+npm start
